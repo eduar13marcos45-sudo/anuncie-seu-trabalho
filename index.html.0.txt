@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Central Autêntica | Links Oficiais</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0b0b0b, #1c1c1c);
+    color: #ffffff;
+    text-align: center;
+}
+
+.container {
+    max-width: 420px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.logo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    box-shadow: 0 0 20px rgba(37,211,102,0.6);
+}
+
+h1 {
+    margin: 10px 0 5px;
+    font-size: 26px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+.link {
+    display: block;
+    background: #25d366;
+    color: #ffffff;
+    padding: 15px;
+    margin: 12px 0;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.link:hover {
+    background: #1da851;
+    transform: scale(1.03);
+}
+
+.secondary {
+    background: #111111;
+}
+
+.secondary:hover {
+    background: #000000;
+}
+
+footer {
+    margin-top: 35px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    font-size: 13px;
+    color: #bbbbbb;
+}
+
+footer a {
+    color: #25d366;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LOGO -->
+    <img class="logo" src="logo.png" alt="Central Autêntica">
+
+    <!-- NOME -->
+    <h1>Central Autêntica</h1>
+
+    <!-- DESCRIÇÃO -->
+    <p class="subtitle">
+        Links oficiais • Ofertas verificadas • Suporte rápido
+    </p>
+
+    <!-- LINKS -->
+    <a class="link" href="#">🔥 Ofertas Imperdíveis</a>
+    <a class="link" href="#">🛍️ Loja Oficial</a>
+    <a class="link" href="https://wa.me/5511982505924" target="_blank">
+        📱 WhatsApp Suporte
+    </a>
+    <a class="link" href="#">📸 Instagram</a>
+    <a class="link" href="#">▶️ YouTube</a>
+
+    <a class="link secondary" href="#">📄 Política de Privacidade</a>
+    <a class="link secondary" href="#">📜 Termos de Uso</a>
+
+    <!-- RODAPÉ -->
+    <footer>
+        © 2026 Central Autêntica<br>
+        Todos os direitos reservados<br><br>
+
+        📞 Suporte WhatsApp:<br>
+        <a href="https://wa.me/5511982505924" target="_blank">
+        (11) 98250-5924</a><br><br>
+
+        🕒 Atendimento: Seg a Sex • 09h às 18h
+    </footer>
+
+</div>
+
+</body>
+</html>
